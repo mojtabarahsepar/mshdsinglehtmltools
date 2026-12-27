@@ -14315,7 +14315,45 @@ KXt9Cg==
                             <li>اگر چند تصویر به یک نام خروجی یکسان برسند، در لاگ هشدار نمایش داده می‌شود؛ بهتر است نام‌های خروجی یکتا بمانند.</li>
                             <li>فایل‌های حاوی اطلاعات شخصی (مانند کدهای ملی واقعی) را فقط روی دستگاه خودتان نگه دارید و منتشر نکنید.</li>
                         </ul>
-                    </div>
+                    
+      <p class="about-text">این راهنما همه مراحل کار با ابزار تغییر نام فایل‌ها در ZIP را از آماده‌سازی فایل نگاشت تا خروجی نهایی قدم‌به‌قدم توضیح می‌دهد.</p>
+      <p class="help-subhead">گردش کار کامل با یک مثال</p>
+      <ol class="help-steps">
+        <li>قالب Excel نمونه را از بخش ۱ دانلود کنید: ستون‌های آن «کد ملی، نام خانوادگی، نام، کد آموزشی، ردیف» است؛ ردیف‌های نمونه را با داده واقعی خودتان جایگزین کنید و کدها را به‌صورت عددی نگه دارید.</li>
+        <li>ZIP نمونه را دانلود کنید: داخل آن دو تصویر با نام‌های 1111111111.jpg و 2222222222.jpg هست که با ردیف‌های نمونه قالب هم‌خوان‌اند؛ همان‌ها را در بخش ۲ بارگذاری کنید تا گردش کار را آزمایش کنید.</li>
+        <li>بعد از بارگذاری فایل نگاشت، پیش‌نمایش جدول (کد ملی ← کد آموزشی) را بررسی کنید؛ ستون کد مبدأ (کد ملی یا شماره دانشجویی) و کد مقصد (کد آموزشی یا شماره دانشجویی) به‌صورت هوشمند انتخاب شده‌اند و می‌توانید آن‌ها را دستی عوض کنید.</li>
+        <li>نام هر تصویر باید همان کد مبدأ باشد؛ برنامه کد را از نام فایل می‌خواند، در جدول پیدا می‌کند و نام جدید را از کد مقصد + پسوند اصلی می‌سازد (مثلاً 1111111111.jpg ← 555001.jpg).</li>
+        <li>روی «شروع پردازش و دانلود خروجی» کلیک کنید؛ یک ZIP دانلود می‌شود که تصاویر تغییرنام‌یافته، تصاویر بدون تطابق با نام اصلی و فایل‌های غیرتصویری بدون تغییر را کنار هم دارد.</li>
+      </ol>
+      <p class="help-subhead">تشخیص هوشمند ستون‌ها و انتخاب برگه</p>
+      <ol class="help-steps">
+        <li>تشخیص بر اساس عنوان ستون انجام می‌شود: نام‌هایی مثل «کد ملی»، «شماره دانشجویی» و «کد آموزشی» (با شکل‌های مختلف املایی و عربی/فارسی) شناسایی می‌شوند.</li>
+        <li>اگر عنوانی پیدا نشد، الگوی داده بررسی می‌شود: ستونی که بیشتر مقادیرش عددی و هم‌طول‌اند (کد ملی معمولاً ۱۰ رقم) کاندید ستون کد می‌شود.</li>
+        <li>نام برگه مهم نیست: اگر فایل چند برگه داشته باشد، برگه‌ای انتخاب می‌شود که ستون‌های کد و نام در آن بهتر پیدا شوند؛ برگه‌های راهنما یا خالی نادیده گرفته می‌شوند.</li>
+        <li>اگر تشخیص خودکار درست نبود، در پنل «انتخاب ستون‌های نگاشت» ستون مبدأ و مقصد را دستی انتخاب کنید و «اعمال ستون‌های انتخابی» را بزنید؛ پیش‌نمایش با انتخاب شما ساخته می‌شود.</li>
+      </ol>
+      <p class="help-subhead">ساخت ستون متنی جدید و خروجی‌ها</p>
+      <ol class="help-steps">
+        <li>در پنل «ساخت ستون جدید»، ستون نام و ستون نام خانوادگی را انتخاب کنید (معمولاً خودکار درست انتخاب می‌شوند) و عنوان ستون جدید را بنویسید.</li>
+        <li>قالب متن را با توکن‌های {نام}، {نام خانوادگی}، {کد مبدأ} و {کد مقصد} بنویسید؛ با دکمه‌های «درج...» توکن‌ها سر جای نشانگر متن وارد می‌شوند. مثلاً: جناب آقای دکتر {نام} {نام خانوادگی} لطفا به کلاس مراجعه نمایید</li>
+        <li>روی «تولید ستون جدید» کلیک کنید تا برای هر ردیف متن ساخته و پیش‌نمایش ده ردیف اول نشان داده شود؛ خروجی‌ها فقط بعد از تولید فعال می‌شوند.</li>
+        <li>خروجی Excel جدید همه ستون‌های اصلی به‌علاوه ستون تولیدشده را دارد؛ خروجی TXT فقط متن ستون جدید (هر رکورد یک خط) و JSON همه ستون‌ها را به‌صورت آرایه‌ای از آبجکت‌ها می‌دهد.</li>
+        <li>خروجی HTML یک جدول کامل و آفلاین با فونت تعبیه‌شده می‌سازد و PDF با بازکردن همان HTML در پنجره چاپ مرورگر تهیه می‌شود؛ گزینه Save as PDF را انتخاب کنید.</li>
+      </ol>
+      <p class="help-subhead">گزارش تصویری کارت ویزیت</p>
+      <ol class="help-steps">
+        <li>بعد از بارگذاری نگاشت و تصاویر (یا ZIP)، دکمه‌های گزارش تصویری در بخش ۳ فعال می‌شوند؛ لازم نیست پردازش تغییر نام را اجرا کرده باشید.</li>
+        <li>هر رکورد روی یک کارت ویزیت نمایش داده می‌شود: عکس متناظر باکیفیت در کنار نام، متن تولیدشده (اگر ساخته باشید) و کد مبدأ ← کد مقصد.</li>
+        <li>تصویر هر رکورد از نام فایلش پیدا می‌شود (همان کد مبدأ)؛ اگر تصویری نباشد به‌جای آن «تصویر یافت نشد» نوشته می‌شود و بقیه کارت کامل است.</li>
+        <li>برای چاپ، گزارش را در چند ستون روی کاغذ A4 با حاشیه امن می‌بینید؛ تصاویر تا عرض ۷۲۰ پیکسل با کیفیت JPEG تعبیه می‌شوند تا فایل گزارش سنگین نشود.</li>
+      </ol>
+      <p class="help-subhead">عیب‌یابی</p>
+      <ol class="help-steps">
+        <li>اگر پیام «ستون کد ملی/آموزشی پیدا نشد» دیدید، عنوان ستون‌ها را دقیق‌تر بنویسید یا ستون‌ها را دستی از پنل انتخاب ستون‌ها برگزینید و اعمال کنید.</li>
+        <li>در لاگ دنبال SKIP (نام فایل کد نداشت)، NOT FOUND (کد در جدول نبود) و DUPLICATE (نام خروجی تکراری) بگردید تا علت هر مورد مشخص شود.</li>
+        <li>اگر فایل Excel خوانده نشد، برگهٔ داده را بررسی کنید: برنامه بدون توجه به نام برگه، برگه‌ای را انتخاب می‌کند که ستون‌های کد و نام در آن پیدا شوند.</li>
+      </ol>
+</div>
                 </details>
 
 
@@ -14350,7 +14388,7 @@ KXt9Cg==
 
                         <div class="update-box">
                             <p class="help-subhead">بررسی به‌روزرسانی</p>
-                            <p class="update-version">نسخهٔ کنونی برنامه: <b id="currentVersionLabel" dir="ltr">1.5.1+1405/10/06-22:10</b></p>
+                            <p class="update-version">نسخهٔ کنونی برنامه: <b id="currentVersionLabel" dir="ltr">1.6.0+1405/10/06-22:24</b></p>
                             <div class="update-actions">
                                 <button type="button" class="about-link primary" id="btnCheckUpdate">بررسی جدیدترین نسخه</button>
                                 <button type="button" class="about-link" id="btnDownloadLatest" disabled>دانلود آخرین نسخه</button>
@@ -14391,7 +14429,7 @@ KXt9Cg==
     const $ = id => document.getElementById(id);
 
     // ---------- نسخه برنامه و بررسی به‌روزرسانی ----------
-    const APP_VERSION = "1.5.1+1405/10/06-22:10";
+    const APP_VERSION = "1.6.0+1405/10/06-22:24";
     const APP_FILE_NAME = "MSHDSmartFilesRenamerInZIP.html";
     const APP_REPO = "mojtabarahsepar/mshdsinglehtmltools";
     const APP_BRANCH = "main";
@@ -14400,10 +14438,38 @@ KXt9Cg==
     // ---------- دوزبانه (فارسی/انگلیسی) ----------
     const translations = {
             "تغییر نام دهنده گروهی هوشمند فایل های مبتکران": "MSHDSmartFilesRenamerInZIP - Works Offline",
+            "خروجی گرفتن": "Exporting",
+            "این راهنما همه مراحل کار با ابزار تغییر نام فایل‌ها در ZIP را از آماده‌سازی فایل نگاشت تا خروجی نهایی قدم‌به‌قدم توضیح می‌دهد.": "This guide explains every step of using the ZIP file renamer, from preparing the mapping file to the final output.",
+            "گردش کار کامل با یک مثال": "Complete workflow with an example",
+            "قالب Excel نمونه را از بخش ۱ دانلود کنید: ستون‌های آن «کد ملی، نام خانوادگی، نام، کد آموزشی، ردیف» است؛ ردیف‌های نمونه را با داده واقعی خودتان جایگزین کنید و کدها را به‌صورت عددی نگه دارید.": "Download the sample Excel template from step 1: its columns are National code, Last name, First name, Educational code, Row; replace the example rows with your real data and keep the codes numeric.",
+            "ZIP نمونه را دانلود کنید: داخل آن دو تصویر با نام‌های 1111111111.jpg و 2222222222.jpg هست که با ردیف‌های نمونه قالب هم‌خوان‌اند؛ همان‌ها را در بخش ۲ بارگذاری کنید تا گردش کار را آزمایش کنید.": "Download the sample ZIP: it contains two images named 1111111111.jpg and 2222222222.jpg matching the template example rows; upload them in step 2 to test the whole workflow.",
+            "بعد از بارگذاری فایل نگاشت، پیش‌نمایش جدول (کد ملی ← کد آموزشی) را بررسی کنید؛ ستون کد مبدأ (کد ملی یا شماره دانشجویی) و کد مقصد (کد آموزشی یا شماره دانشجویی) به‌صورت هوشمند انتخاب شده‌اند و می‌توانید آن‌ها را دستی عوض کنید.": "After loading the mapping file, check the preview table (national code → educational code); the source-code column (national code or student number) and output-code column (educational code or student number) are detected intelligently and can be changed manually.",
+            "نام هر تصویر باید همان کد مبدأ باشد؛ برنامه کد را از نام فایل می‌خواند، در جدول پیدا می‌کند و نام جدید را از کد مقصد + پسوند اصلی می‌سازد (مثلاً 1111111111.jpg ← 555001.jpg).": "Each image must be named with its source code; the app reads the code from the file name, looks it up in the table, and builds the new name from the output code plus the original extension (for example 1111111111.jpg → 555001.jpg).",
+            "روی «شروع پردازش و دانلود خروجی» کلیک کنید؛ یک ZIP دانلود می‌شود که تصاویر تغییرنام‌یافته، تصاویر بدون تطابق با نام اصلی و فایل‌های غیرتصویری بدون تغییر را کنار هم دارد.": "Click “Start processing and download output”; a ZIP is downloaded containing the renamed images, unmatched images under their original names, and unchanged non-image files.",
+            "تشخیص هوشمند ستون‌ها و انتخاب برگه": "Smart column detection and sheet selection",
+            "تشخیص بر اساس عنوان ستون انجام می‌شود: نام‌هایی مثل «کد ملی»، «شماره دانشجویی» و «کد آموزشی» (با شکل‌های مختلف املایی و عربی/فارسی) شناسایی می‌شوند.": "Detection uses column headers: names such as “National code”, “Student number” and “Educational code” (in their Persian/Arabic spelling variants) are recognized.",
+            "اگر عنوانی پیدا نشد، الگوی داده بررسی می‌شود: ستونی که بیشتر مقادیرش عددی و هم‌طول‌اند (کد ملی معمولاً ۱۰ رقم) کاندید ستون کد می‌شود.": "If no header matches, data patterns are examined: a column whose values are mostly numeric and equal-length (a national code is usually 10 digits) becomes a code-column candidate.",
+            "نام برگه مهم نیست: اگر فایل چند برگه داشته باشد، برگه‌ای انتخاب می‌شود که ستون‌های کد و نام در آن بهتر پیدا شوند؛ برگه‌های راهنما یا خالی نادیده گرفته می‌شوند.": "The sheet name does not matter: with multiple sheets, the one whose code and name columns match best is selected; cover or empty sheets are ignored.",
+            "اگر تشخیص خودکار درست نبود، در پنل «انتخاب ستون‌های نگاشت» ستون مبدأ و مقصد را دستی انتخاب کنید و «اعمال ستون‌های انتخابی» را بزنید؛ پیش‌نمایش با انتخاب شما ساخته می‌شود.": "If auto-detection chose wrongly, select the source and output columns manually in the “Select mapping columns” panel and click “Apply selected columns”; the preview is rebuilt from your choice.",
+            "ساخت ستون متنی جدید و خروجی‌ها": "Creating a new text column and exports",
+            "در پنل «ساخت ستون جدید»، ستون نام و ستون نام خانوادگی را انتخاب کنید (معمولاً خودکار درست انتخاب می‌شوند) و عنوان ستون جدید را بنویسید.": "In the “Create a new column” panel, select the first-name and last-name columns (usually detected automatically) and type the new column title.",
+            "قالب متن را با توکن‌های {نام}، {نام خانوادگی}، {کد مبدأ} و {کد مقصد} بنویسید؛ با دکمه‌های «درج...» توکن‌ها سر جای نشانگر متن وارد می‌شوند. مثلاً: جناب آقای دکتر {نام} {نام خانوادگی} لطفا به کلاس مراجعه نمایید": "Write the text template using the tokens {نام}, {نام خانوادگی}, {کد مبدأ} and {کد مقصد}; the “Insert...” buttons place tokens at the text cursor. For example: Dear Dr. {نام} {نام خانوادگی}, please come to class.",
+            "روی «تولید ستون جدید» کلیک کنید تا برای هر ردیف متن ساخته و پیش‌نمایش ده ردیف اول نشان داده شود؛ خروجی‌ها فقط بعد از تولید فعال می‌شوند.": "Click “Generate new column” to build the text for every row and preview the first ten rows; exports become enabled only after generation.",
+            "خروجی Excel جدید همه ستون‌های اصلی به‌علاوه ستون تولیدشده را دارد؛ خروجی TXT فقط متن ستون جدید (هر رکورد یک خط) و JSON همه ستون‌ها را به‌صورت آرایه‌ای از آبجکت‌ها می‌دهد.": "The new Excel export contains all original columns plus the generated one; TXT export contains only the new column text (one record per line), and JSON export gives all columns as an array of objects.",
+            "خروجی HTML یک جدول کامل و آفلاین با فونت تعبیه‌شده می‌سازد و PDF با بازکردن همان HTML در پنجره چاپ مرورگر تهیه می‌شود؛ گزینه Save as PDF را انتخاب کنید.": "The HTML export builds a complete offline table with the embedded font, and PDF is produced by opening the same HTML in the browser print window; choose Save as PDF.",
+            "گزارش تصویری کارت ویزیت": "Business-card image report",
+            "بعد از بارگذاری نگاشت و تصاویر (یا ZIP)، دکمه‌های گزارش تصویری در بخش ۳ فعال می‌شوند؛ لازم نیست پردازش تغییر نام را اجرا کرده باشید.": "After loading the mapping and the images (or ZIP), the image-report buttons in step 3 become enabled; you do not need to have run the renaming process.",
+            "هر رکورد روی یک کارت ویزیت نمایش داده می‌شود: عکس متناظر باکیفیت در کنار نام، متن تولیدشده (اگر ساخته باشید) و کد مبدأ ← کد مقصد.": "Each record is shown on a business card: its high-quality matching photo beside the name, generated text (if built), and source → output codes.",
+            "تصویر هر رکورد از نام فایلش پیدا می‌شود (همان کد مبدأ)؛ اگر تصویری نباشد به‌جای آن «تصویر یافت نشد» نوشته می‌شود و بقیه کارت کامل است.": "Each record’s image is found from its file name (the same source code); if there is none, “Image not found” is shown instead and the rest of the card is complete.",
+            "برای چاپ، گزارش را در چند ستون روی کاغذ A4 با حاشیه امن می‌بینید؛ تصاویر تا عرض ۷۲۰ پیکسل با کیفیت JPEG تعبیه می‌شوند تا فایل گزارش سنگین نشود.": "For printing, cards are laid out in columns on A4 with safe margins; images are embedded up to 720px wide as JPEG so the report file stays manageable.",
+            "عیب‌یابی": "Troubleshooting",
+            "اگر پیام «ستون کد ملی/آموزشی پیدا نشد» دیدید، عنوان ستون‌ها را دقیق‌تر بنویسید یا ستون‌ها را دستی از پنل انتخاب ستون‌ها برگزینید و اعمال کنید.": "If you see a “code column not found” message, fix the header wording or select the columns manually in the column panel and apply them.",
+            "در لاگ دنبال SKIP (نام فایل کد نداشت)، NOT FOUND (کد در جدول نبود) و DUPLICATE (نام خروجی تکراری) بگردید تا علت هر مورد مشخص شود.": "In the log, look for SKIP (file name had no code), NOT FOUND (code not in the table) and DUPLICATE (duplicate output name) to diagnose each case.",
+            "اگر فایل Excel خوانده نشد، برگهٔ داده را بررسی کنید: برنامه بدون توجه به نام برگه، برگه‌ای را انتخاب می‌کند که ستون‌های کد و نام در آن پیدا شوند.": "If the Excel file is not read, check the data sheet: regardless of its name, the app picks the sheet whose code and name columns are found.",
             "دانلود قالب Excel نمونه": "Download sample Excel template",
             "دانلود ZIP نمونه (تصاویر آزمایشی)": "Download sample ZIP (test images)",
             "قالب Excel و ZIP نمونه برای آزمایش سریع گردش کار؛ کد تصویرهای ZIP نمونه با ردیف‌های نمونه قالب هماهنگ است.": "Sample Excel template and ZIP for a quick workflow test; the sample ZIP image codes match the template example rows.",
-            "پس از پردازش، با دکمه‌های «دانلود گزارش تصویری (HTML)» یا «گزارش تصویری PDF» یک گزارش دیگر بسازید که برای هر رکورد، اطلاعات آن (نام، کد مبدأ، کد خروجی و متن تولیدشده در صورت وجود) را همراه با تصویر متناظرش نشان می‌دهد.": "After processing, use “Download image report (HTML)” or “Image report (PDF)” to build a business-card-style image report that shows each record’s high-quality matching image alongside its name, source code, output code and generated text (if any).",
+            "پس از پردازش، با دکمه‌های «دانلود گزارش تصویری (HTML)» یا «گزارش تصویری PDF» یک گزارش تصویری به‌شکل کارت ویزیت بسازید که برای هر رکورد، تصویر باکیفیت متناظر آن را کنار نام، کد مبدأ، کد خروجی و متن تولیدشده (در صورت وجود) نمایش می‌دهد.": "After processing, use “Download image report (HTML)” or “Image report (PDF)” to build a business-card-style image report that shows each record’s high-quality matching image alongside its name, source code, output code and generated text (if any).",
             "دانلود گزارش تصویری (HTML)": "Download image report (HTML)",
             "گزارش تصویری PDF": "Image report (PDF)",
             "گزارش تصویری": "Image report",

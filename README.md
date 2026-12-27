@@ -20,7 +20,7 @@ A single-file Persian tool for creating random, memorable and PIN passwords — 
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**Current version:** `1.2.0+1405/10/06-22:18`
+**Current version:** `1.3.0+1405/10/06-22:24`
 
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
@@ -46,7 +46,7 @@ A standalone browser app for reading Excel and CSV files and creating multi-leve
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html
 
-**Current version:** `1.1.2+1405/10/06-22:10`
+**Current version:** `1.2.0+1405/10/06-22:24`
 
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartReportBuilder.html
 
@@ -69,7 +69,7 @@ A single-file Persian tool for bulk-renaming images — as separate files or ins
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html
 
-**Current version:** `1.5.1+1405/10/06-22:10`
+**Current version:** `1.6.0+1405/10/06-22:24`
 
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartFilesRenamerInZIP.html
 
@@ -163,7 +163,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**نسخهٔ کنونی:** `1.2.0+1405/10/06-22:18`
+**نسخهٔ کنونی:** `1.3.0+1405/10/06-22:24`
 
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
@@ -189,7 +189,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html
 
-**نسخهٔ کنونی:** `1.1.2+1405/10/06-22:10`
+**نسخهٔ کنونی:** `1.2.0+1405/10/06-22:24`
 
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartReportBuilder.html
 
@@ -212,7 +212,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html
 
-**نسخهٔ کنونی:** `1.5.1+1405/10/06-22:10`
+**نسخهٔ کنونی:** `1.6.0+1405/10/06-22:24`
 
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartFilesRenamerInZIP.html
 
