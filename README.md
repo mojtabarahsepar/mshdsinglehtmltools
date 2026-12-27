@@ -20,7 +20,7 @@ A single-file Persian tool for creating random, memorable and PIN passwords — 
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**Current version:** `1.1.0+1405/10/06-22:10`
+**Current version:** `1.2.0+__RELEASE_STAMP2__`
 
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
@@ -36,6 +36,7 @@ A single-file Persian tool for creating random, memorable and PIN passwords — 
 - Copy individually or copy all, show/hide passwords, and download passwords as a text file (TXT)
 - Optional history (stored only in this browser's local storage, with delete and export)
 - `Ctrl + Enter` keyboard shortcut, right-to-left Persian responsive UI (mobile and desktop), security tips and FAQ sections
+- Fully offline (embedded Vazirmatn font, no CDN), bilingual Persian/English interface, with User Guide and About sections (author's GitHub profile and update checker)
 
 ---
 
@@ -138,31 +139,31 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 ## فارسی
 
-### تولیدکننده امن رمز عبور، گزارش‌ساز هوشمند و تغییر نام دهنده گروهی هوشمند فایل های مبتکران
+### تولیدکننده امن رمز عبور مبتکران، گزارش‌ساز هوشمند و تغییر نام دهنده گروهی هوشمند فایل های مبتکران
 
 این ریپو شامل سه برنامهٔ تک‌فایلی فارسی است که **کاملاً آفلاین و محلی** کار می‌کنند؛ هیچ داده‌ای به سرور ارسال نمی‌شود و همهٔ پردازش‌ها داخل مرورگر شما انجام می‌شوند:
 
 نسخهٔ انگلیسی توضیحات در ابتدای همین فایل آمده است.
 
-1. **تولیدکننده امن رمز عبور** — ساخت رمزهای تصادفی، به‌یادماندنی و کد پین
+1. **تولیدکننده امن رمز عبور مبتکران** — ساخت رمزهای تصادفی، به‌یادماندنی و کد پین
 2. **گزارش‌ساز هوشمند مبتکران (MSHDSmartReportBuilder - Works Offline)** — ساخت گزارش از فایل‌های Excel و CSV
 3. **تغییر نام دهنده گروهی هوشمند فایل های مبتکران (MSHDSmartFilesRenamerInZIP)** — تغییر نام گروهی تصاویر بر اساس جدول نگاشت Excel/CSV
 
 | برنامه | دموی زنده | فایل |
 |---|---|---|
-| تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
+| تولیدکننده امن رمز عبور مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
 | گزارش‌ساز هوشمند مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
 | تغییر نام دهنده گروهی هوشمند فایل های مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html | `MSHDSmartFilesRenamerInZIP.html` |
 
 ---
 
-### ۱) تولیدکننده امن رمز عبور
+### ۱) تولیدکننده امن رمز عبور مبتکران
 
 یک ابزار تک‌فایلی و فارسی برای ساخت رمزهای عبور تصادفی، به‌یادماندنی و کد پین — **کاملاً آفلاین و محلی**؛ هیچ بخشی از داده به سرور ارسال نمی‌شود و تمام محاسبات داخل مرورگر شما با استفاده از `crypto.getRandomValues` انجام می‌شود.
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**نسخهٔ کنونی:** `1.1.0+1405/10/06-22:10`
+**نسخهٔ کنونی:** `1.2.0+__RELEASE_STAMP2__`
 
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
@@ -178,6 +179,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 - کپی تکی/همه، نمایش/مخفی‌کردن رمزها، دانلود فایل متنی (TXT)
 - تاریخچه اختیاری (فقط در حافظه محلی همین مرورگر، با امکان حذف و خروجی‌گرفتن)
 - میانبر صفحه‌کلید `Ctrl + Enter`، رابط فارسی راست‌چین و واکنش‌گرا (موبایل و دسکتاپ)، بخش نکات امنیتی و سوالات متداول
+- کاملاً آفلاین (فونت وزیرمتن تعبیه‌شده، بدون CDN)، رابط دوزبانه فارسی/انگلیسی، با بخش‌های «راهنما» و «درباره» (پروفایل گیت‌هاب سازنده و بررسی به‌روزرسانی)
 
 ---
 
@@ -260,7 +262,7 @@ python3 -m http.server 8000
 
 ```
 .
-├── MSHDPasswordGenerator.html      # تولیدکننده امن رمز عبور (HTML + CSS + JS در یک فایل)
+├── MSHDPasswordGenerator.html      # تولیدکننده امن رمز عبور مبتکران (HTML + CSS + JS در یک فایل)
 ├── MSHDSmartReportBuilder.html   # گزارش‌ساز هوشمند مبتکران — کاملاً آفلاین و خودکفا
 ├── MSHDSmartFilesRenamerInZIP.html     # تغییر نام گروهی فایل‌ها در ZIP — کاملاً آفلاین و خودکفا
 ├── MSHDSmartFilesRenamerInZIP.xlsx     # فایل نمونهٔ نگاشت برای ابزار تغییر نام (داده‌های آزمایشی)
