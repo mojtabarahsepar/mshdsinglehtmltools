@@ -20,6 +20,8 @@ A single-file Persian tool for creating random, memorable and PIN passwords — 
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
+**Current version:** `1.1.0+1405/10/06-22:10`
+
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
 ### Features
@@ -43,6 +45,8 @@ A standalone browser app for reading Excel and CSV files and creating multi-leve
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html
 
+**Current version:** `1.1.2+1405/10/06-22:10`
+
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartReportBuilder.html
 
 ### Features
@@ -63,6 +67,8 @@ A standalone browser app for reading Excel and CSV files and creating multi-leve
 A single-file Persian tool for bulk-renaming images — as separate files or inside a ZIP archive — from an Excel/CSV/TXT mapping table (national code → educational code); **fully offline**, because the Excel (SheetJS) and ZIP (JSZip) libraries and the Vazirmatn font are embedded in the file itself. A sample mapping file (`MSHDSmartFilesRenamerInZIP.xlsx`, with demo data) is included in this repository next to the app.
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html
+
+**Current version:** `1.5.1+1405/10/06-22:10`
 
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartFilesRenamerInZIP.html
 
@@ -156,6 +162,8 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
+**نسخهٔ کنونی:** `1.1.0+1405/10/06-22:10`
+
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
 #### امکانات
@@ -179,6 +187,8 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html
 
+**نسخهٔ کنونی:** `1.1.2+1405/10/06-22:10`
+
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartReportBuilder.html
 
 #### امکانات
@@ -199,6 +209,8 @@ This project is published publicly; for reuse, please refer to the repository pa
 ابزاری تک‌فایلی و فارسی برای تغییر نام گروهی تصاویر ـ به‌صورت فایل‌های جداگانه یا داخل یک فایل ZIP ـ بر اساس جدول نگاشت Excel/CSV/TXT (کد ملی ← کد آموزشی)؛ **کاملاً آفلاین** و بدون نیاز به اینترنت، چون کتابخانه‌های Excel (SheetJS) و ZIP (JSZip) و فونت وزیرمتن داخل خود فایل تعبیه شده‌اند. فایل نمونهٔ نگاشت `MSHDSmartFilesRenamerInZIP.xlsx` با داده‌های آزمایشی در همین ریپو کنار برنامه قرار دارد.
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html
+
+**نسخهٔ کنونی:** `1.5.1+1405/10/06-22:10`
 
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartFilesRenamerInZIP.html
 
