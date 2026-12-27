@@ -7,8 +7,8 @@
 
 | برنامه | دموی زنده | فایل |
 |---|---|---|
-| تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
-| گزارش‌ساز هوشمند مبتکران | https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
+| تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
+| گزارش‌ساز هوشمند مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
 
 ---
 
@@ -16,9 +16,9 @@
 
 یک ابزار تک‌فایلی و فارسی برای ساخت رمزهای عبور تصادفی، به‌یادماندنی و کد پین — **کاملاً آفلاین و محلی**؛ هیچ بخشی از داده به سرور ارسال نمی‌شود و تمام محاسبات داخل مرورگر شما با استفاده از `crypto.getRandomValues` انجام می‌شود.
 
-**دموی زنده:** https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDPasswordGenerator.html
+**دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdpasswordgenerator/blob/main/MSHDPasswordGenerator.html
+**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
 ### امکانات
 
@@ -39,9 +39,9 @@
 
 برنامه‌ای مستقل سمت مرورگر برای خواندن فایل‌های Excel و CSV و ساخت گزارش‌های چندسطحی، جدول‌های آماری و نمودارهای قابل چاپ — **بدون نیاز به اینترنت**؛ کتابخانه‌های SheetJS (Excel)، Chart.js و فونت متغیر وزیرمتن داخل خود فایل تعبیه شده‌اند و برنامه حتی با بازکردن مستقیم فایل (`file://`) بدون سرور و بدون اتصال اینترنت اجرا می‌شود.
 
-**دموی زنده:** https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDSmartReportBuilder.html
+**دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html
 
-**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdpasswordgenerator/blob/main/MSHDSmartReportBuilder.html
+**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartReportBuilder.html
 
 ### امکانات
 
@@ -61,13 +61,13 @@
 هیچ مرحله build یا نصبی لازم نیست؛ کافی است یکی از این روش‌ها را انتخاب کنید:
 
 1. صفحات را در مرورگر باز کنید:
-   - تولیدکننده رمز عبور: [دموی زنده](https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDPasswordGenerator.html)
-   - گزارش‌ساز هوشمند: [دموی زنده](https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDSmartReportBuilder.html)
+   - تولیدکننده رمز عبور: [دموی زنده](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html)
+   - گزارش‌ساز هوشمند: [دموی زنده](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html)
 2. یا فایل موردنظر (`MSHDPasswordGenerator.html` یا `MSHDSmartReportBuilder.html`) را دانلود و مستقیم در مرورگر باز کنید.
 3. یا ریپو را clone کنید:
 
 ```bash
-git clone https://github.com/mojtabarahsepar/mshdpasswordgenerator.git
+git clone https://github.com/mojtabarahsepar/mshdsinglehtmltools.git
 ```
 
 و سپس فایل موردنظر را در مرورگر باز کنید. برای اجرای بهتر (مثلاً روی گوشی)، می‌توانید با یک وب‌سرور ساده هم سرو کنید:
