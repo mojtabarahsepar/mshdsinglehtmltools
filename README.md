@@ -1,4 +1,4 @@
-# MSHD Single HTML Tools
+# MSHD Single HTML Tools — Secure Password Generator, Smart Report Builder & Smart Files Renamer
 
 This repository contains three single-file Persian tools that run **fully offline and locally**; no data is ever sent to a server and all processing happens in your browser (the Persian version follows below):
 
@@ -132,9 +132,9 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 ## فارسی
 
-### تولیدکننده امن رمز عبور و گزارش‌ساز هوشمند مبتکران
+### تولیدکننده امن رمز عبور، گزارش‌ساز هوشمند و تغییر نام دهنده گروهی هوشمند فایل های مبتکران
 
-این ریپو شامل دو برنامهٔ تک‌فایلی فارسی است که **کاملاً آفلاین و محلی** کار می‌کنند؛ هیچ داده‌ای به سرور ارسال نمی‌شود و همهٔ پردازش‌ها داخل مرورگر شما انجام می‌شوند:
+این ریپو شامل سه برنامهٔ تک‌فایلی فارسی است که **کاملاً آفلاین و محلی** کار می‌کنند؛ هیچ داده‌ای به سرور ارسال نمی‌شود و همهٔ پردازش‌ها داخل مرورگر شما انجام می‌شوند:
 
 نسخهٔ انگلیسی توضیحات در ابتدای همین فایل آمده است.
 
