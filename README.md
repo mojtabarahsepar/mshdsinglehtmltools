@@ -7,7 +7,7 @@
 
 | برنامه | دموی زنده | فایل |
 |---|---|---|
-| تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdpasswordgenerator/ | `index.html` |
+| تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
 | گزارش‌ساز هوشمند مبتکران | https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
 
 ---
@@ -16,7 +16,9 @@
 
 یک ابزار تک‌فایلی و فارسی برای ساخت رمزهای عبور تصادفی، به‌یادماندنی و کد پین — **کاملاً آفلاین و محلی**؛ هیچ بخشی از داده به سرور ارسال نمی‌شود و تمام محاسبات داخل مرورگر شما با استفاده از `crypto.getRandomValues` انجام می‌شود.
 
-**دموی زنده:** https://mojtabarahsepar.github.io/mshdpasswordgenerator/
+**دموی زنده:** https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDPasswordGenerator.html
+
+**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdpasswordgenerator/blob/main/MSHDPasswordGenerator.html
 
 ### امکانات
 
@@ -59,9 +61,9 @@
 هیچ مرحله build یا نصبی لازم نیست؛ کافی است یکی از این روش‌ها را انتخاب کنید:
 
 1. صفحات را در مرورگر باز کنید:
-   - تولیدکننده رمز عبور: [دموی زنده](https://mojtabarahsepar.github.io/mshdpasswordgenerator/)
+   - تولیدکننده رمز عبور: [دموی زنده](https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDPasswordGenerator.html)
    - گزارش‌ساز هوشمند: [دموی زنده](https://mojtabarahsepar.github.io/mshdpasswordgenerator/MSHDSmartReportBuilder.html)
-2. یا فایل موردنظر (`index.html` یا `MSHDSmartReportBuilder.html`) را دانلود و مستقیم در مرورگر باز کنید.
+2. یا فایل موردنظر (`MSHDPasswordGenerator.html` یا `MSHDSmartReportBuilder.html`) را دانلود و مستقیم در مرورگر باز کنید.
 3. یا ریپو را clone کنید:
 
 ```bash
@@ -72,7 +74,7 @@ git clone https://github.com/mojtabarahsepar/mshdpasswordgenerator.git
 
 ```bash
 python3 -m http.server 8000
-# سپس http://localhost:8000/ (رمز عبور) یا http://localhost:8000/MSHDSmartReportBuilder.html (گزارش‌ساز) را باز کنید
+# سپس http://localhost:8000/MSHDPasswordGenerator.html (رمز عبور) یا http://localhost:8000/MSHDSmartReportBuilder.html (گزارش‌ساز) را باز کنید
 ```
 
 ## حریم خصوصی و امنیت
@@ -86,7 +88,7 @@ python3 -m http.server 8000
 
 ```
 .
-├── index.html                    # تولیدکننده امن رمز عبور (HTML + CSS + JS در یک فایل)
+├── MSHDPasswordGenerator.html      # تولیدکننده امن رمز عبور (HTML + CSS + JS در یک فایل)
 ├── MSHDSmartReportBuilder.html   # گزارش‌ساز هوشمند مبتکران — کاملاً آفلاین و خودکفا
 └── README.md
 ```
