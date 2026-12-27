@@ -290,6 +290,16 @@ Offline edition: SheetJS, Chart.js and the Vazirmatn variable font are embedded 
         .help-steps li,.help-list li{margin-bottom:3px}
         .help-subhead{font-weight:800;margin:8px 0 6px;color:var(--text);font-size:14px}
         .help-note{font-size:12.5px;color:var(--muted);background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:10px 12px;line-height:1.95;margin:10px 0 0}
+        .update-box{margin-top:16px;border:1px solid var(--border);background:#f8fafc;border-radius:13px;padding:14px}
+        .update-box .help-subhead{margin-top:0}
+        .update-version{font-size:13.5px;color:var(--muted);margin:0 0 10px}
+        .update-version b{color:var(--text);direction:ltr;display:inline-block}
+        .update-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+        button.about-link{font-family:inherit;cursor:pointer}
+        button.about-link:disabled{opacity:.55;cursor:not-allowed}
+        .update-status{font-size:13px;line-height:1.95;color:var(--muted);margin:0;min-height:26px}
+        .update-status.ok{color:#15803d;font-weight:700}
+        .update-status.error{color:#b91c1c;font-weight:700}
 
         /* فاصله‌گذاری و ظاهر فیلدهای فرم و ورودی‌ها.
    Spacing and presentation for form fields and inputs. */
@@ -1703,6 +1713,17 @@ Offline edition: SheetJS, Chart.js and the Vazirmatn variable font are embedded 
                             <a class="about-link primary" href="https://github.com/mojtabarahsepar/mshdpasswordgenerator" target="_blank" rel="noopener noreferrer">مشاهده پروژه در گیت‌هاب</a>
                             <a class="about-link" href="https://github.com/mojtabarahsepar" target="_blank" rel="noopener noreferrer">مشاهده پروفایل گیت‌هاب</a>
                             <a class="about-link" href="https://mshd.ir" target="_blank" rel="noopener noreferrer">وب‌سایت شخصی</a>
+                        </div>
+
+                        <div class="update-box">
+                            <p class="help-subhead">بررسی به‌روزرسانی</p>
+                            <p class="update-version">نسخهٔ کنونی برنامه: <b id="currentVersionLabel" dir="ltr">1.1.0</b></p>
+                            <div class="update-actions">
+                                <button type="button" class="about-link primary" id="btnCheckUpdate">بررسی جدیدترین نسخه</button>
+                                <button type="button" class="about-link" id="btnDownloadLatest" disabled>دانلود آخرین نسخه</button>
+                            </div>
+                            <p class="update-status" id="updateStatus" role="status" aria-live="polite">برای بررسی به‌روزرسانی، به اینترنت متصل باشید و روی دکمهٔ «بررسی جدیدترین نسخه» کلیک کنید.</p>
+                            <p class="help-note">پس از دانلود فایل جدید، آن را با فایل فعلی (MSHDSmartReportBuilder.html) جایگزین کنید تا به‌روزرسانی کامل شود؛ سپس همین فایل جدید را باز کنید.</p>
                         </div>
 
                     </div>
@@ -17235,6 +17256,15 @@ cnQudW1kLmpzLm1hcAo=
         const FONT_STACK =
             '"Vazirmatn FD", "Vazirmatn", "B Koodak", "B Nazanin", Tahoma, sans-serif';
 
+        /* نسخه و مشخصات فایل برنامه برای بررسی به‌روزرسانی از گیت‌هاب.
+           App version and file identity used by the GitHub update checker.
+           هنگام انتشار نسخهٔ جدید، مقدار APP_VERSION را افزایش دهید؛ بخش «درباره»
+           همین مقدار را در فایل منتشرشده روی گیت‌هاب جست‌وجو و مقایسه می‌کند. */
+        const APP_VERSION = "1.1.0";
+        const APP_FILE_NAME = "MSHDSmartReportBuilder.html";
+        const APP_REPO = "mojtabarahsepar/mshdpasswordgenerator";
+        const APP_BRANCH = "main";
+
         const SORT_PAGE_SIZE = 100;
         const DATA_CHUNK_SIZE = 6000;
         const WORKER_CHUNK_SIZE = 5000;
@@ -17297,6 +17327,12 @@ cnQudW1kLmpzLm1hcAo=
         ===================================================================== */
         const translations = {
             "گزارش‌ساز هوشمند بدون نیاز به اینترنت مبتکران": "MSHDSmartReportBuilder - Works Offline",
+            "بررسی به‌روزرسانی": "Check for updates",
+            "نسخهٔ کنونی برنامه:": "Current app version:",
+            "بررسی جدیدترین نسخه": "Check for latest version",
+            "دانلود آخرین نسخه": "Download the latest version",
+            "برای بررسی به‌روزرسانی، به اینترنت متصل باشید و روی دکمهٔ «بررسی جدیدترین نسخه» کلیک کنید.": "To check for updates, connect to the internet and click “Check for latest version”.",
+            "پس از دانلود فایل جدید، آن را با فایل فعلی (MSHDSmartReportBuilder.html) جایگزین کنید تا به‌روزرسانی کامل شود؛ سپس همین فایل جدید را باز کنید.": "After downloading the new file, replace the current file (MSHDSmartReportBuilder.html) with it to complete the update, then open the new file.",
             "۸. درباره": "8. About",
             "۷. راهنما": "7. User Guide",
             "نام کاربری گیت‌هاب": "GitHub username",
@@ -21273,6 +21309,154 @@ ${clone.innerHTML}
             style.textContent = `@media print { @page { size: A4 ${orientation}; @bottom-center { content: "${pageLabel}" counter(page) "${ofLabel}" counter(pages); font-family: Arial, sans-serif; font-size: 8pt; color: #475569; } } }`;
         }
         $("pageOrientation").addEventListener("change", updatePrintOrientation);
+
+
+        /* =========================================================
+           بررسی به‌روزرسانی از گیت‌هاب / GitHub update checker
+           (فقط هنگام کلیک کاربر به اینترنت متصل می‌شود؛ بدنه اصلی برنامه کاملاً آفلاین است.
+           This only uses the network when the user clicks; the app itself stays fully offline.)
+           ========================================================= */
+
+        let latestVersionCache = null;
+        let latestFileTextCache = null;
+
+        function updateText(faText, enText) {
+            return currentLanguage === "en" ? enText : faText;
+        }
+
+        function parseVersionParts(version) {
+            return String(version || "").split(/[.-]/).map(part => {
+                const n = parseInt(part, 10);
+                return Number.isNaN(n) ? 0 : n;
+            });
+        }
+
+        function isNewerVersion(remoteVersion, localVersion) {
+            const remote = parseVersionParts(remoteVersion);
+            const local = parseVersionParts(localVersion);
+            const length = Math.max(remote.length, local.length);
+            for (let i = 0; i < length; i++) {
+                if ((remote[i] || 0) > (local[i] || 0)) return true;
+                if ((remote[i] || 0) < (local[i] || 0)) return false;
+            }
+            return false;
+        }
+
+        function setUpdateStatus(message, kind) {
+            const el = $("updateStatus");
+            if (!el) return;
+            el.textContent = message;
+            el.className = "update-status" + (kind ? " " + kind : "");
+        }
+
+        async function fetchLatestAppFile() {
+            const url = "https://raw.githubusercontent.com/" + APP_REPO + "/" + APP_BRANCH + "/" + APP_FILE_NAME;
+            const response = await fetch(url, { cache: "no-store" });
+            if (!response.ok) throw new Error("HTTP " + response.status);
+            const text = await response.text();
+            const match = text.match(/const APP_VERSION\s*=\s*"([^"]+)"/);
+            if (!match) throw new Error(updateText(
+                "نشانهٔ نسخه در فایل گیت‌هاب پیدا نشد.",
+                "Version marker not found in the GitHub file."
+            ));
+            latestVersionCache = match[1];
+            latestFileTextCache = text;
+            return { version: match[1], text };
+        }
+
+        async function checkForUpdates() {
+            const checkBtn = $("btnCheckUpdate");
+            const downloadBtn = $("btnDownloadLatest");
+            if (checkBtn) checkBtn.disabled = true;
+            if (downloadBtn) downloadBtn.disabled = true;
+            setUpdateStatus(updateText(
+                "در حال بررسی جدیدترین نسخه در گیت‌هاب...",
+                "Checking GitHub for the latest version..."
+            ));
+            try {
+                const latest = await fetchLatestAppFile();
+                if (isNewerVersion(latest.version, APP_VERSION)) {
+                    setUpdateStatus(updateText(
+                        "نسخهٔ " + latest.version + " منتشر شده است و نسخهٔ کنونی شما " + APP_VERSION + " است. برای به‌روزرسانی روی «دانلود آخرین نسخه» کلیک کنید.",
+                        "Version " + latest.version + " is available (you are on " + APP_VERSION + "). Click “Download the latest version” to update."
+                    ), "ok");
+                    if (downloadBtn) downloadBtn.disabled = false;
+                } else {
+                    setUpdateStatus(updateText(
+                        "شما از جدیدترین نسخه استفاده می‌کنید (نسخهٔ " + APP_VERSION + ").",
+                        "You are using the latest version (" + APP_VERSION + ")."
+                    ), "ok");
+                }
+            } catch (error) {
+                setUpdateStatus(updateText(
+                    "بررسی به‌روزرسانی ناموفق بود؛ اتصال اینترنت را بررسی کنید. (" + error.message + ")",
+                    "Update check failed; please check your internet connection. (" + error.message + ")"
+                ), "error");
+            } finally {
+                if (checkBtn) checkBtn.disabled = false;
+            }
+        }
+
+        async function downloadLatestVersion() {
+            const downloadBtn = $("btnDownloadLatest");
+            if (downloadBtn) downloadBtn.disabled = true;
+            setUpdateStatus(updateText(
+                "در حال دریافت آخرین نسخه فایل...",
+                "Downloading the latest file..."
+            ));
+            try {
+                const latest = latestFileTextCache
+                    ? { version: latestVersionCache, text: latestFileTextCache }
+                    : await fetchLatestAppFile();
+                const fileText = latest.text;
+                let saved = false;
+                if (window.showSaveFilePicker) {
+                    try {
+                        const handle = await window.showSaveFilePicker({
+                            suggestedName: APP_FILE_NAME,
+                            types: [{ description: "HTML", accept: { "text/html": [".html"] } }]
+                        });
+                        const writable = await handle.createWritable();
+                        await writable.write(fileText);
+                        await writable.close();
+                        saved = true;
+                    } catch (pickerError) {
+                        if (pickerError && pickerError.name === "AbortError") {
+                            setUpdateStatus(updateText("دانلود لغو شد.", "Download cancelled."), "error");
+                            return;
+                        }
+                        saved = false;
+                    }
+                }
+                if (!saved) {
+                    const blob = new Blob([fileText], { type: "text/html;charset=utf-8" });
+                    const url = URL.createObjectURL(blob);
+                    const link = document.createElement("a");
+                    link.href = url;
+                    link.download = APP_FILE_NAME;
+                    document.body.appendChild(link);
+                    link.click();
+                    link.remove();
+                    setTimeout(() => URL.revokeObjectURL(url), 4000);
+                }
+                setUpdateStatus(updateText(
+                    "آخرین نسخه (" + latest.version + ") دانلود شد. اگر فایل روی فایل فعلی بازنویسی نشده است، فایل دانلودشده را جایگزین " + APP_FILE_NAME + " کنید و دوباره باز کنید.",
+                    "The latest version (" + latest.version + ") was downloaded. If it did not overwrite the current file, replace " + APP_FILE_NAME + " with the downloaded file and open it again."
+                ), "ok");
+            } catch (error) {
+                setUpdateStatus(updateText(
+                    "دانلود آخرین نسخه ناموفق بود؛ اتصال اینترنت را بررسی کنید. (" + error.message + ")",
+                    "Download failed; please check your internet connection. (" + error.message + ")"
+                ), "error");
+            } finally {
+                if (downloadBtn) downloadBtn.disabled = false;
+            }
+        }
+
+        const currentVersionLabelEl = $("currentVersionLabel");
+        if (currentVersionLabelEl) currentVersionLabelEl.textContent = APP_VERSION;
+        $("btnCheckUpdate")?.addEventListener("click", checkForUpdates);
+        $("btnDownloadLatest")?.addEventListener("click", downloadLatestVersion);
 
 
         /* =========================================================
