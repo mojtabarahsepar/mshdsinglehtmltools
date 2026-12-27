@@ -68,7 +68,7 @@ A single-file Persian tool for bulk-renaming images — as separate files or ins
 
 ### Features
 
-- Load the mapping table as Excel (`.xlsx`/`.xls`), CSV or TXT; the “National code” and “Educational code” columns are detected automatically from the headers (independent of the worksheet name), with a record preview; national-code and student-number columns are also detected intelligently from their data patterns, and any column can be selected manually
+- Load the mapping table as Excel (`.xlsx`/`.xls`), CSV or TXT; the “National code” and “Educational code” columns are detected automatically from the headers (independent of the worksheet name), with a record preview; national-code and student-number columns are also detected intelligently from their data patterns, and any column can be selected manually; step 1 also offers a downloadable sample Excel template and a sample ZIP of test images whose file names match the template's example rows
 - Two input modes: bulk-select image files, or upload a ZIP archive; the output is always a downloaded ZIP (`renamed_images.zip`)
 - Each image's new name is built from its mapped educational code plus its original extension; images with no match keep their original name, and non-image files inside a ZIP are copied unchanged
 - Full processing report in the on-page log (renamed, not found, invalid and duplicate cases)
@@ -204,7 +204,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 #### امکانات
 
-- بارگذاری جدول نگاشت با فرمت Excel (`.xlsx`/`.xls`)، CSV یا TXT و شناسایی خودکار ستون‌های «کد ملی» و «کد آموزشی» از روی عنوان ستون‌ها، به‌همراه پیش‌نمایش رکوردها؛ ستون‌های کد ملی و شماره دانشجویی و کد خروجی به‌صورت هوشمند (از روی عنوان و الگوی داده، بدون وابستگی به نام برگه) شناسایی می‌شوند و در صورت نیاز می‌توانید ستون‌ها را دستی انتخاب کنید
+- بارگذاری جدول نگاشت با فرمت Excel (`.xlsx`/`.xls`)، CSV یا TXT و شناسایی خودکار ستون‌های «کد ملی» و «کد آموزشی» از روی عنوان ستون‌ها، به‌همراه پیش‌نمایش رکوردها؛ ستون‌های کد ملی و شماره دانشجویی و کد خروجی به‌صورت هوشمند (از روی عنوان و الگوی داده، بدون وابستگی به نام برگه) شناسایی می‌شوند و در صورت نیاز می‌توانید ستون‌ها را دستی انتخاب کنید؛ قالب Excel نمونه و ZIP نمونه (تصاویر آزمایشی هماهنگ با ردیف‌های نمونه قالب) نیز از بخش ۱ برنامه قابل دانلود است
 - دو حالت ورودی: انتخاب گروهی فایل‌های تصویر یا بارگذاری یک فایل ZIP؛ خروجی همیشه یک ZIP دانلودشده (`renamed_images.zip`) است
 - نام جدید هر تصویر از کد آموزشی متناظر و پسوند اصلی آن ساخته می‌شود؛ تصاویر بدون تطابق در جدول با نام اصلی باقی می‌مانند و فایل‌های غیرتصویری داخل ZIP بدون تغییر کپی می‌شوند
 - گزارش کامل پردازش در لاگ صفحه (تغییرنام‌یافته‌ها، یافت‌نشده‌ها، موارد نامعتبر و تکراری)
