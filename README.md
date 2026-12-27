@@ -20,7 +20,7 @@ A single-file Persian tool for creating random, memorable and PIN passwords — 
 
 **Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**Current version:** `1.2.0+__RELEASE_STAMP2__`
+**Current version:** `1.2.0+1405/10/06-22:18`
 
 **View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
@@ -163,7 +163,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 **دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
 
-**نسخهٔ کنونی:** `1.2.0+__RELEASE_STAMP2__`
+**نسخهٔ کنونی:** `1.2.0+1405/10/06-22:18`
 
 **مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
 
