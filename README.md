@@ -4,13 +4,13 @@ This repository contains three single-file Persian tools that run **fully offlin
 
 1. **Secure Password Generator** — create random, memorable and PIN passwords
 2. **MSHD Smart Report Builder (MSHDSmartReportBuilder - Works Offline)** — build reports from Excel and CSV files
-3. **MSHDRenameFilesInZIP** — bulk-rename images/files inside ZIP archives from an Excel/CSV mapping table
+3. **MSHDSmartFilesRenamerInZIP** — bulk-rename images/files inside ZIP archives from an Excel/CSV mapping table
 
 | App | Live demo | File |
 |---|---|---|
 | Secure Password Generator | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
 | MSHD Smart Report Builder | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
-| MSHDRenameFilesInZIP | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html | `MSHDRenameFilesInZIP.html` |
+| MSHDSmartFilesRenamerInZIP | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html | `MSHDSmartFilesRenamerInZIP.html` |
 
 ---
 
@@ -58,13 +58,13 @@ A standalone browser app for reading Excel and CSV files and creating multi-leve
 
 ---
 
-## 3) MSHDRenameFilesInZIP — Bulk Rename Files in ZIP
+## 3) MSHDSmartFilesRenamerInZIP — Bulk Rename Files in ZIP
 
-A single-file Persian tool for bulk-renaming images — as separate files or inside a ZIP archive — from an Excel/CSV/TXT mapping table (national code → educational code); **fully offline**, because the Excel (SheetJS) and ZIP (JSZip) libraries and the Vazirmatn font are embedded in the file itself. A sample mapping file (`MSHDRenameFilesInZIP.xlsx`, with demo data) is included in this repository next to the app.
+A single-file Persian tool for bulk-renaming images — as separate files or inside a ZIP archive — from an Excel/CSV/TXT mapping table (national code → educational code); **fully offline**, because the Excel (SheetJS) and ZIP (JSZip) libraries and the Vazirmatn font are embedded in the file itself. A sample mapping file (`MSHDSmartFilesRenamerInZIP.xlsx`, with demo data) is included in this repository next to the app.
 
-**Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html
+**Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html
 
-**View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDRenameFilesInZIP.html
+**View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartFilesRenamerInZIP.html
 
 ### Features
 
@@ -85,8 +85,8 @@ No build or installation step is required; choose one of these options:
 1. Open the pages in your browser:
    - Password generator: [Live demo](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html)
    - Smart Report Builder: [Live demo](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html)
-   - MSHDRenameFilesInZIP: [Live demo](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html)
-2. Or download the file you need (`MSHDPasswordGenerator.html`, `MSHDSmartReportBuilder.html` or `MSHDRenameFilesInZIP.html`) and open it directly in your browser.
+   - MSHDSmartFilesRenamerInZIP: [Live demo](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html)
+2. Or download the file you need (`MSHDPasswordGenerator.html`, `MSHDSmartReportBuilder.html` or `MSHDSmartFilesRenamerInZIP.html`) and open it directly in your browser.
 3. Or clone the repository:
 
 ```bash
@@ -97,14 +97,14 @@ Then open the file you need in your browser. For a better experience (e.g. on a 
 
 ```bash
 python3 -m http.server 8000
-# then open http://localhost:8000/MSHDPasswordGenerator.html (password generator), http://localhost:8000/MSHDSmartReportBuilder.html (report builder), or http://localhost:8000/MSHDRenameFilesInZIP.html (rename files)
+# then open http://localhost:8000/MSHDPasswordGenerator.html (password generator), http://localhost:8000/MSHDSmartReportBuilder.html (report builder), or http://localhost:8000/MSHDSmartFilesRenamerInZIP.html (rename files)
 ```
 
 ## Privacy & security
 
 - No passwords or data are sent to any server; the pages also work without the internet (the password generator only loads the Vazirmatn font from a CDN, falling back to the system font; the Smart Report Builder is fully self-contained, with its fonts and libraries inside the file itself).
 - In the Smart Report Builder, your Excel/CSV files are only read and processed inside your browser and are never uploaded anywhere; the only optional network connection is the “Check for latest version” button in the About section.
-- In MSHDRenameFilesInZIP, images and the mapping file are likewise processed only inside your browser; its only optional network connection is the “Check for latest version” button in its About section.
+- In MSHDSmartFilesRenamerInZIP, images and the mapping file are likewise processed only inside your browser; its only optional network connection is the “Check for latest version” button in its About section.
 - If enabled, generated-password history is stored only in this browser's `localStorage` on your own device, and can be deleted at any time.
 - Security advice: use a unique password for every account, keep them in a password manager, and enable two-factor authentication (2FA) on important accounts.
 
@@ -114,8 +114,8 @@ python3 -m http.server 8000
 .
 ├── MSHDPasswordGenerator.html      # Secure password generator (HTML + CSS + JS in one file)
 ├── MSHDSmartReportBuilder.html   # MSHD Smart Report Builder — fully offline & self-contained
-├── MSHDRenameFilesInZIP.html     # Bulk rename files in ZIP — fully offline & self-contained
-├── MSHDRenameFilesInZIP.xlsx     # Sample mapping file for the rename tool (demo data)
+├── MSHDSmartFilesRenamerInZIP.html     # Bulk rename files in ZIP — fully offline & self-contained
+├── MSHDSmartFilesRenamerInZIP.xlsx     # Sample mapping file for the rename tool (demo data)
 └── README.md
 ```
 
@@ -140,13 +140,13 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 1. **تولیدکننده امن رمز عبور** — ساخت رمزهای تصادفی، به‌یادماندنی و کد پین
 2. **گزارش‌ساز هوشمند مبتکران (MSHDSmartReportBuilder - Works Offline)** — ساخت گزارش از فایل‌های Excel و CSV
-3. **تغییر نام دهنده گروهی فایل های مبتکران (MSHDRenameFilesInZIP)** — تغییر نام گروهی تصاویر بر اساس جدول نگاشت Excel/CSV
+3. **تغییر نام دهنده گروهی هوشمند فایل های مبتکران (MSHDSmartFilesRenamerInZIP)** — تغییر نام گروهی تصاویر بر اساس جدول نگاشت Excel/CSV
 
 | برنامه | دموی زنده | فایل |
 |---|---|---|
 | تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
 | گزارش‌ساز هوشمند مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
-| تغییر نام دهنده گروهی فایل های مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html | `MSHDRenameFilesInZIP.html` |
+| تغییر نام دهنده گروهی هوشمند فایل های مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html | `MSHDSmartFilesRenamerInZIP.html` |
 
 ---
 
@@ -194,13 +194,13 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 ---
 
-### ۳) تغییر نام دهنده گروهی فایل های مبتکران — MSHDRenameFilesInZIP
+### ۳) تغییر نام دهنده گروهی هوشمند فایل های مبتکران — MSHDSmartFilesRenamerInZIP
 
-ابزاری تک‌فایلی و فارسی برای تغییر نام گروهی تصاویر ـ به‌صورت فایل‌های جداگانه یا داخل یک فایل ZIP ـ بر اساس جدول نگاشت Excel/CSV/TXT (کد ملی ← کد آموزشی)؛ **کاملاً آفلاین** و بدون نیاز به اینترنت، چون کتابخانه‌های Excel (SheetJS) و ZIP (JSZip) و فونت وزیرمتن داخل خود فایل تعبیه شده‌اند. فایل نمونهٔ نگاشت `MSHDRenameFilesInZIP.xlsx` با داده‌های آزمایشی در همین ریپو کنار برنامه قرار دارد.
+ابزاری تک‌فایلی و فارسی برای تغییر نام گروهی تصاویر ـ به‌صورت فایل‌های جداگانه یا داخل یک فایل ZIP ـ بر اساس جدول نگاشت Excel/CSV/TXT (کد ملی ← کد آموزشی)؛ **کاملاً آفلاین** و بدون نیاز به اینترنت، چون کتابخانه‌های Excel (SheetJS) و ZIP (JSZip) و فونت وزیرمتن داخل خود فایل تعبیه شده‌اند. فایل نمونهٔ نگاشت `MSHDSmartFilesRenamerInZIP.xlsx` با داده‌های آزمایشی در همین ریپو کنار برنامه قرار دارد.
 
-**دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html
+**دموی زنده:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html
 
-**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDRenameFilesInZIP.html
+**مشاهده فایل در گیت‌هاب:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartFilesRenamerInZIP.html
 
 #### امکانات
 
@@ -221,8 +221,8 @@ This project is published publicly; for reuse, please refer to the repository pa
 1. صفحات را در مرورگر باز کنید:
    - تولیدکننده رمز عبور: [دموی زنده](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html)
    - گزارش‌ساز هوشمند: [دموی زنده](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html)
-   - تغییر نام گروهی فایل‌ها در ZIP: [دموی زنده](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html)
-2. یا فایل موردنظر (`MSHDPasswordGenerator.html` یا `MSHDSmartReportBuilder.html` یا `MSHDRenameFilesInZIP.html`) را دانلود و مستقیم در مرورگر باز کنید.
+   - تغییر نام گروهی فایل‌ها در ZIP: [دموی زنده](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartFilesRenamerInZIP.html)
+2. یا فایل موردنظر (`MSHDPasswordGenerator.html` یا `MSHDSmartReportBuilder.html` یا `MSHDSmartFilesRenamerInZIP.html`) را دانلود و مستقیم در مرورگر باز کنید.
 3. یا ریپو را clone کنید:
 
 ```bash
@@ -233,7 +233,7 @@ git clone https://github.com/mojtabarahsepar/mshdsinglehtmltools.git
 
 ```bash
 python3 -m http.server 8000
-# سپس http://localhost:8000/MSHDPasswordGenerator.html (رمز عبور)، http://localhost:8000/MSHDSmartReportBuilder.html (گزارش‌ساز) یا http://localhost:8000/MSHDRenameFilesInZIP.html (تغییر نام فایل‌ها) را باز کنید
+# سپس http://localhost:8000/MSHDPasswordGenerator.html (رمز عبور)، http://localhost:8000/MSHDSmartReportBuilder.html (گزارش‌ساز) یا http://localhost:8000/MSHDSmartFilesRenamerInZIP.html (تغییر نام فایل‌ها) را باز کنید
 ```
 
 ### حریم خصوصی و امنیت
@@ -250,8 +250,8 @@ python3 -m http.server 8000
 .
 ├── MSHDPasswordGenerator.html      # تولیدکننده امن رمز عبور (HTML + CSS + JS در یک فایل)
 ├── MSHDSmartReportBuilder.html   # گزارش‌ساز هوشمند مبتکران — کاملاً آفلاین و خودکفا
-├── MSHDRenameFilesInZIP.html     # تغییر نام گروهی فایل‌ها در ZIP — کاملاً آفلاین و خودکفا
-├── MSHDRenameFilesInZIP.xlsx     # فایل نمونهٔ نگاشت برای ابزار تغییر نام (داده‌های آزمایشی)
+├── MSHDSmartFilesRenamerInZIP.html     # تغییر نام گروهی فایل‌ها در ZIP — کاملاً آفلاین و خودکفا
+├── MSHDSmartFilesRenamerInZIP.xlsx     # فایل نمونهٔ نگاشت برای ابزار تغییر نام (داده‌های آزمایشی)
 └── README.md
 ```
 
