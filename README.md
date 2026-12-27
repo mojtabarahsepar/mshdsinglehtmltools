@@ -2,6 +2,8 @@
 
 این ریپو شامل دو برنامهٔ تک‌فایلی فارسی است که **کاملاً آفلاین و محلی** کار می‌کنند؛ هیچ داده‌ای به سرور ارسال نمی‌شود و همهٔ پردازش‌ها داخل مرورگر شما انجام می‌شوند:
 
+نسخهٔ انگلیسی توضیحات در انتهای همین فایل آمده است. (The English version of this documentation follows at the end of this file.)
+
 1. **تولیدکننده امن رمز عبور** — ساخت رمزهای تصادفی، به‌یادماندنی و کد پین
 2. **گزارش‌ساز هوشمند مبتکران (MSHDSmartReportBuilder - Works Offline)** — ساخت گزارش از فایل‌های Excel و CSV
 
@@ -101,3 +103,109 @@ python3 -m http.server 8000
 ## مجوز
 
 این پروژه به‌صورت عمومی منتشر شده است؛ برای استفاده مجدد، لطفاً به صفحه ریپو در گیت‌هاب مراجعه کنید.
+
+---
+
+## English
+
+This repository contains two single-file Persian tools that run **fully offline and locally**; no data is ever sent to a server and all processing happens in your browser:
+
+1. **Secure Password Generator** — create random, memorable and PIN passwords
+2. **MSHD Smart Report Builder (MSHDSmartReportBuilder - Works Offline)** — build reports from Excel and CSV files
+
+| App | Live demo | File |
+|---|---|---|
+| Secure Password Generator | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
+| MSHD Smart Report Builder | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
+
+---
+
+### 1) Secure Password Generator
+
+A single-file Persian tool for creating random, memorable and PIN passwords — **fully offline and local**; no parts of your data are sent to a server, and all computations are performed in your browser using `crypto.getRandomValues`.
+
+**Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html
+
+**View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDPasswordGenerator.html
+
+#### Features
+
+- **Three generation modes**
+  - Random passwords (length 4–64, generate 1–20 passwords at a time)
+  - Memorable passphrases from random words with a custom separator, plus a trailing number and symbol
+  - PIN codes (4–12 digits)
+- **Per-position character boxes:** one box is shown for every password character, and for each position you can tick exactly which character types it may contain — lowercase (`a`), uppercase (`A`), digits (`1`) and symbols (`!`) — with “apply to all positions” buttons and ready-made patterns (e.g. “first letter uppercase, rest lowercase” and “alternating letters and digits”)
+- Character-type controls, removal of ambiguous/confusing characters, custom character exclusion, and ready-made strength profiles (10–32 characters)
+- **Live strength meter:** 5-level strength bar, entropy in bits (computed per position), and approximate crack time
+- Copy individually or copy all, show/hide passwords, and download passwords as a text file (TXT)
+- Optional history (stored only in this browser's local storage, with delete and export)
+- `Ctrl + Enter` keyboard shortcut, right-to-left Persian responsive UI (mobile and desktop), security tips and FAQ sections
+
+---
+
+### 2) Smart Report Builder — MSHDSmartReportBuilder - Works Offline
+
+A standalone browser app for reading Excel and CSV files and creating multi-level reports, statistical tables and printable charts — **with no internet required**; the SheetJS (Excel), Chart.js and Vazirmatn variable font libraries are embedded inside the file itself, and the app runs even when the file is opened directly (`file://`) with no server and no internet connection.
+
+**Live demo:** https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html
+
+**View the file on GitHub:** https://github.com/mojtabarahsepar/mshdsinglehtmltools/blob/main/MSHDSmartReportBuilder.html
+
+#### Features
+
+- Load Excel and CSV files (`.xlsx`, `.xls`, `.xlsm`, `.csv`) and select the worksheet and columns; Excel is processed in the background with an embedded, offline Web Worker
+- Report header details (organization name, report title, preparer and Jalali date), and selection/ordering of display columns
+- Sorting and value ordering (including manual/file order), table settings and calculations
+- Chart management: chart type, title, source column and layout (multi-column/vertical)
+- Multiple outputs: **CSV**, **standalone HTML** (the exported file is also offline, with the embedded font), **Print / PDF**, and **compact print**
+- Bilingual Persian/English interface with a language switch at the top of the page
+- “User Guide” (step-by-step help) and “About” (app information and the author's GitHub profile) sections
+- **GitHub update checker** in the About section: shows the current app version, compares it with the latest published version, and downloads/saves the new file (this only connects to the internet when clicked)
+
+---
+
+### Running the apps
+
+No build or installation step is required; choose one of these options:
+
+1. Open the pages in your browser:
+   - Password generator: [Live demo](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html)
+   - Smart Report Builder: [Live demo](https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html)
+2. Or download the file you need (`MSHDPasswordGenerator.html` or `MSHDSmartReportBuilder.html`) and open it directly in your browser.
+3. Or clone the repository:
+
+```bash
+git clone https://github.com/mojtabarahsepar/mshdsinglehtmltools.git
+```
+
+Then open the file you need in your browser. For a better experience (e.g. on a phone), you can also serve it with a simple web server:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000/MSHDPasswordGenerator.html (password generator) or http://localhost:8000/MSHDSmartReportBuilder.html (report builder)
+```
+
+### Privacy & security
+
+- No passwords or data are sent to any server; the pages also work without the internet (the password generator only loads the Vazirmatn font from a CDN, falling back to the system font; the Smart Report Builder is fully self-contained, with its fonts and libraries inside the file itself).
+- In the Smart Report Builder, your Excel/CSV files are only read and processed inside your browser and are never uploaded anywhere; the only optional network connection is the “Check for latest version” button in the About section.
+- If enabled, generated-password history is stored only in this browser's `localStorage` on your own device, and can be deleted at any time.
+- Security advice: use a unique password for every account, keep them in a password manager, and enable two-factor authentication (2FA) on important accounts.
+
+### Project structure
+
+```
+.
+├── MSHDPasswordGenerator.html      # Secure password generator (HTML + CSS + JS in one file)
+├── MSHDSmartReportBuilder.html   # MSHD Smart Report Builder — fully offline & self-contained
+└── README.md
+```
+
+### Author
+
+- GitHub profile: [Mojtaba Rahsepar (@mojtabarahsepar)](https://github.com/mojtabarahsepar)
+- Website: https://mshd.ir
+
+### License
+
+This project is published publicly; for reuse, please refer to the repository page on GitHub.
