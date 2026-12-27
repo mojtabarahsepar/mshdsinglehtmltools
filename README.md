@@ -140,13 +140,13 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 1. **تولیدکننده امن رمز عبور** — ساخت رمزهای تصادفی، به‌یادماندنی و کد پین
 2. **گزارش‌ساز هوشمند مبتکران (MSHDSmartReportBuilder - Works Offline)** — ساخت گزارش از فایل‌های Excel و CSV
-3. **تغییر نام گروهی فایل‌ها در ZIP مبتکران (MSHDRenameFilesInZIP)** — تغییر نام گروهی تصاویر بر اساس جدول نگاشت Excel/CSV
+3. **تغییر نام دهنده گروهی فایل های مبتکران (MSHDRenameFilesInZIP)** — تغییر نام گروهی تصاویر بر اساس جدول نگاشت Excel/CSV
 
 | برنامه | دموی زنده | فایل |
 |---|---|---|
 | تولیدکننده امن رمز عبور | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDPasswordGenerator.html | `MSHDPasswordGenerator.html` |
 | گزارش‌ساز هوشمند مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDSmartReportBuilder.html | `MSHDSmartReportBuilder.html` |
-| تغییر نام گروهی فایل‌ها در ZIP | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html | `MSHDRenameFilesInZIP.html` |
+| تغییر نام دهنده گروهی فایل های مبتکران | https://mojtabarahsepar.github.io/mshdsinglehtmltools/MSHDRenameFilesInZIP.html | `MSHDRenameFilesInZIP.html` |
 
 ---
 
@@ -194,7 +194,7 @@ This project is published publicly; for reuse, please refer to the repository pa
 
 ---
 
-### ۳) تغییر نام گروهی فایل‌ها در ZIP مبتکران — MSHDRenameFilesInZIP
+### ۳) تغییر نام دهنده گروهی فایل های مبتکران — MSHDRenameFilesInZIP
 
 ابزاری تک‌فایلی و فارسی برای تغییر نام گروهی تصاویر ـ به‌صورت فایل‌های جداگانه یا داخل یک فایل ZIP ـ بر اساس جدول نگاشت Excel/CSV/TXT (کد ملی ← کد آموزشی)؛ **کاملاً آفلاین** و بدون نیاز به اینترنت، چون کتابخانه‌های Excel (SheetJS) و ZIP (JSZip) و فونت وزیرمتن داخل خود فایل تعبیه شده‌اند. فایل نمونهٔ نگاشت `MSHDRenameFilesInZIP.xlsx` با داده‌های آزمایشی در همین ریپو کنار برنامه قرار دارد.
 
